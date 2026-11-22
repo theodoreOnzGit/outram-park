@@ -93,6 +93,10 @@ pub mod raffles;
 pub mod petir;
 #[cfg(feature = "bugis")]
 pub mod bugis;
+#[cfg(feature = "punggol")]
+pub mod punggol;
+#[cfg(feature = "kembangan")]
+pub mod kembangan;
 #[cfg(feature = "redhill")]
 pub mod redhill;
 #[cfg(feature = "bishan")]

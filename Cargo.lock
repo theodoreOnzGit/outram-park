@@ -1072,9 +1072,9 @@ checksum = "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06"
 
 [[package]]
 name = "bedok"
-version = "0.0.3"
+version = "0.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ba89268d2ba1b6d586841a0d21c8d1e996e94ad62e81a81c040fa274836aa878"
+checksum = "9355fb03cd57c8d02fc34994cf8242b3014f7d3659ea521f32111bc7e748fbc8"
 dependencies = [
  "petir",
  "thiserror 2.0.20",
@@ -1095,9 +1095,9 @@ dependencies = [
 
 [[package]]
 name = "bishan"
-version = "0.0.3"
+version = "0.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "847fe442c64aa3475f64d5b3d0380c830bb9a199d21ec811052961be82d132c4"
+checksum = "e68e4aaf75cc18ce381aa2eaead8cc5d0d8f48ac65ccb78327422e81d8580e73"
 dependencies = [
  "petir",
  "uom",
@@ -1241,19 +1241,20 @@ dependencies = [
 
 [[package]]
 name = "boon-lay"
-version = "0.2.2"
+version = "0.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ba6ddfed4f7a3e8fe627e6f846f36d6bb3271bf929584b72757f0a15e6bc05bb"
+checksum = "302f5762128ec609d15dafa0f0496753e4efd160470629cdf285cbd47ca14c43"
 dependencies = [
  "anyhow",
  "fission-yields-data",
+ "kembangan",
  "openmc-endf-8-depletion-lib-b",
  "outram-mc-libs",
  "petir",
  "rayon",
  "serde",
- "serde-xml-rs",
  "serde_json",
+ "spin 0.10.1",
  "uom",
  "wgpu 30.0.1",
 ]
@@ -1301,20 +1302,21 @@ dependencies = [
 
 [[package]]
 name = "buangkok"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "af5ca9119a0b5df20f6846c6d5f4dffd0799a269d2e474bd9995236f22f5f072"
+checksum = "7a649ebd709745539b4c3983e77697ac0185fdd37042c33ffff395b056adddde"
 dependencies = [
  "changi",
  "petir",
+ "punggol",
  "uom",
 ]
 
 [[package]]
 name = "bugis"
-version = "0.0.1"
+version = "0.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9009db7c296920d581e4e38dc49e70d589792a95b7ed4c3896c6de298ffbc8a8"
+checksum = "05857ab824d82b74225bbfe444bc7a69825e33b52a122a15682a53143108e1da"
 dependencies = [
  "csv",
  "egui 0.36.1",
@@ -1551,9 +1553,9 @@ dependencies = [
 
 [[package]]
 name = "changi"
-version = "0.0.3"
+version = "0.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dbb4694301349664dba98b99d76b07ff88dab233d023ce1622d480cb1b37460e"
+checksum = "14d81aa3cce1280ec6d86caf9aba7912a98678114eb3a4a7e01eaaf88b90350f"
 dependencies = [
  "petir",
  "rayon",
@@ -1562,9 +1564,9 @@ dependencies = [
 
 [[package]]
 name = "chem-eng-real-time-process-control-simulator"
-version = "0.2.5"
+version = "0.2.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "27c66ba90c192edd703594399879e1b69e1bb493423f26bf1f8fd27ee3803abb"
+checksum = "13a226dcf98bc319866b7ed654cf28262f20cb1d7b50b059102b90e04cf9b6c6"
 dependencies = [
  "approx",
  "csv",
@@ -2115,9 +2117,9 @@ checksum = "be1e0bca6c3637f992fc1cc7cbc52a78c1ef6db076dbf1059c4323d6a2048376"
 
 [[package]]
 name = "deck-based-open-source-visualisation-engine-for-reactors-dover"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a9e6113704688f47897cec95d0928e2320391963da7be03eaa1a5fa129bce4d2"
+checksum = "98b867a184223ba06a3f80dbdd5d9782101b1ce527873d0d866bcf1db0a8b4b9"
 dependencies = [
  "outram-park-fork-dwsim-libs",
  "petir",
@@ -2258,9 +2260,9 @@ dependencies = [
 
 [[package]]
 name = "dhoby-ghaut"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e6063d4b51d7769f22743f6566d3808aae3d2a1447976908ad305fe079df4f88"
+checksum = "ee5b453c63f40485044db9879fdf5b957756752778578fea201d73e5360c4c7f"
 dependencies = [
  "bugis",
  "eframe 0.36.1",
@@ -2270,6 +2272,8 @@ dependencies = [
  "js-sys",
  "knowledge-oriented-vv-analysis-for-nuclear-sciences-kovan",
  "kopitiam-pdf",
+ "log",
+ "miniz_oxide 0.8.9",
  "nee_soon",
  "njoy-outram-park-fork",
  "outram-blender",
@@ -3114,10 +3118,11 @@ checksum = "2acce4a10f12dc2fb14a218589d4f1f62ef011b2d0cc4b3cb1bba8e94da14649"
 
 [[package]]
 name = "farrer-park"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3ecfbdc1295e7664fb91e711dee451e7ff332b919ebc837d716924fc2a436f6a"
+checksum = "5a113f63a2e121bbfcceb92d83d53f650c5da56118ac66f4cc8c176119644635"
 dependencies = [
+ "hashbrown 0.16.1",
  "outram-foam-basic-lib",
  "petir",
  "thiserror 2.0.20",
@@ -3247,7 +3252,7 @@ checksum = "5e139bc46ca777eb5efaf62df0ab8cc5fd400866427e56c68b22e414e53bd3be"
 dependencies = [
  "futures-core",
  "futures-sink",
- "spin",
+ "spin 0.9.9",
 ]
 
 [[package]]
@@ -4950,7 +4955,7 @@ dependencies = [
  "hash32 0.2.1",
  "rustc_version",
  "serde",
- "spin",
+ "spin 0.9.9",
  "stable_deref_trait",
 ]
 
@@ -5579,11 +5584,26 @@ dependencies = [
 
 [[package]]
 name = "kaki-bukit"
-version = "0.0.3"
+version = "0.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5637e4d3522abefd70d80727ef39311c6348f29150aac307a7c9e760c3861d74"
+checksum = "d6afcbe697bff637ef62873a7cec7902bd4a9004191f22e6d837bd775a7e59a3"
 dependencies = [
  "petir",
+]
+
+[[package]]
+name = "kembangan"
+version = "0.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "459ad57a0d6d4fbedb66a3fc5dfeb840faad24192c333a90ed27ae900e399130"
+dependencies = [
+ "anyhow",
+ "njoy-outram-park-fork",
+ "outram-mc-libs",
+ "petir",
+ "punggol",
+ "rayon",
+ "serde",
 ]
 
 [[package]]
@@ -5605,9 +5625,9 @@ checksum = "e2db585e1d738fc771bf08a151420d3ed193d9d895a36df7f6f8a9456b911ddc"
 
 [[package]]
 name = "knowledge-oriented-vv-analysis-for-nuclear-sciences-kovan"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "08d4ed37822fd10d98d39b0e06805213a1aec2149e77acae2913b8f2e039490f"
+checksum = "38476ab7fd4e3ecd0e0841af36aaea60df103e7d6507a6b4a7c72e4d573b6d27"
 dependencies = [
  "bugis",
  "clap",
@@ -5777,9 +5797,9 @@ dependencies = [
 
 [[package]]
 name = "kovan-codegen"
-version = "0.0.5"
+version = "0.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3c069f150073a4911b042d543848342453344f8c1422cc1591f716cdf561210c"
+checksum = "ef49a597dadd3afd71e10b7eed14d4c2ddf920496324de76bfad3d6e303a74a3"
 dependencies = [
  "kovan-common",
  "serde",
@@ -5788,9 +5808,9 @@ dependencies = [
 
 [[package]]
 name = "kovan-common"
-version = "0.0.5"
+version = "0.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2b80d007f78c0c11b9753ac8e75f8a5fce3acfa06bce569436fe6057581c7966"
+checksum = "cefb15ada57ba5243f7428aa9c66bc2ab24fb76bfb8d5d1137c3fd6db98ce3d9"
 dependencies = [
  "aes-gcm",
  "argon2",
@@ -5814,9 +5834,9 @@ dependencies = [
 
 [[package]]
 name = "kovan-discovery"
-version = "0.0.5"
+version = "0.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "406cb7a414a68022393204aa638ff410a11d7a7845ea66571d71114efe897cc3"
+checksum = "a1dd9af08c0392de12ae690385e7df67de9bb528d6675e54d4676793e27b5530"
 dependencies = [
  "gix",
  "grep-matcher",
@@ -5831,9 +5851,9 @@ dependencies = [
 
 [[package]]
 name = "kovan-literature"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1bdd783dbb6eaf68a3c291b9cb93e9a7dcd53a10759604e8642b3b6ce8952fd2"
+checksum = "9012190344fcbff1f7e52a4c6f043cb27a3363035d3c5f900019b2821e2e6060"
 dependencies = [
  "html5ever",
  "icu_casemap",
@@ -5855,9 +5875,9 @@ dependencies = [
 
 [[package]]
 name = "kovan-metrics"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1c073cf207562a5344b0dc7c7a5fab32b6f744c03b77ec5183028d09d15599ab"
+checksum = "6cceeef4fb95b35229526ef1d3cd557f4336d80d87aa6d362d7dac42092ce19e"
 dependencies = [
  "kovan-common",
  "kovan-discovery",
@@ -5867,9 +5887,9 @@ dependencies = [
 
 [[package]]
 name = "kovan-semantics"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2cb91d310c6540e396110bb2aff5afdab4646af71bd70f84675c2cfbffb30e93"
+checksum = "e63a8cc8cb1c0c444df7174a78354abc3295eb9d4c55f346e9c8355e530c0232"
 dependencies = [
  "kovan-common",
  "kovan-discovery",
@@ -5879,9 +5899,9 @@ dependencies = [
 
 [[package]]
 name = "kovan-web"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4b9ed20a3958af098f3475262578b58fa9b37407e1634b57ca7b6aa3dbe76174"
+checksum = "6a329c064018caf3318d1612c748dc9fb712c4d8c62406759ddf7bd7b5d36196"
 dependencies = [
  "bugis",
  "egui 0.36.1",
@@ -5934,7 +5954,7 @@ version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bbd2bcb4c963f2ddae06a2efc7e9f3591312473c50c6685e1f298068316e66fe"
 dependencies = [
- "spin",
+ "spin 0.9.9",
 ]
 
 [[package]]
@@ -6516,10 +6536,11 @@ dependencies = [
 
 [[package]]
 name = "nee_soon"
-version = "0.0.5"
+version = "0.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d0808119746305dcb9226b7c0d87c86d6ee0c1a77f26dd8cc4bae0d711cff916"
+checksum = "cbb42af38433b3b57ba809fcebfc9a7c449bea55a2e38777addbbc3af30e44dd"
 dependencies = [
+ "hashbrown 0.16.1",
  "njoy-outram-park-fork",
  "outram-blender",
  "outram-foam-appbuilder-lib",
@@ -6528,6 +6549,7 @@ dependencies = [
  "petir",
  "serde",
  "serde_json",
+ "spin 0.10.1",
  "tampines",
  "teh-o-prke",
  "thiserror 2.0.20",
@@ -6596,12 +6618,13 @@ dependencies = [
 
 [[package]]
 name = "njoy-outram-park-fork"
-version = "0.0.7"
+version = "0.0.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a684dea86a8eff94d16fc70e65cda2c93d5f8660e3af56be1b463ba46550d122"
+checksum = "d8d40ff336e8843166d48b5aa5e3edcf2b441603d22376096281fd7f2d4c6c67"
 dependencies = [
  "directories 5.0.1",
  "fs2",
+ "hashbrown 0.16.1",
  "hdf5-pure",
  "log",
  "miniz_oxide 0.8.9",
@@ -6609,6 +6632,7 @@ dependencies = [
  "ratatui",
  "rayon",
  "sha2",
+ "spin 0.10.1",
  "thiserror 2.0.20",
  "uom",
  "wgpu 30.0.1",
@@ -7164,23 +7188,21 @@ checksum = "c08d65885ee38876c4f86fa503fb49d7b507c2b62552df7c70b2fce627e06381"
 
 [[package]]
 name = "openmc-endf-8-depletion-lib-a"
-version = "1.0.1"
+version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f47182ad7d6fee991ad80fdb21960eef765067a4765d34e9ecec7c2c9a6cf815"
+checksum = "64286b2a469c95614aed9497b762b84410311f918fe05ce88b341bbc3048b43f"
 dependencies = [
+ "roxmltree",
  "serde",
- "serde-xml-rs",
 ]
 
 [[package]]
 name = "openmc-endf-8-depletion-lib-b"
-version = "1.0.0"
+version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2b45b56c1199f22efc3ddce9cf64acb4a21ce7bca7b9df30f94f7a01e7aaa263"
+checksum = "6a30b45d8d13e72e84ff8d51714ebfe7802d5d911cff461b5f295b2ffc88b04b"
 dependencies = [
  "openmc-endf-8-depletion-lib-a",
- "serde",
- "serde-xml-rs",
 ]
 
 [[package]]
@@ -7220,11 +7242,12 @@ dependencies = [
 
 [[package]]
 name = "outram-blender"
-version = "0.0.7"
+version = "0.0.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f949ab81b32b56aee6d79ad0962bbd1cbfab5e74d9f43d3cdabcfd8e510b0f6b"
+checksum = "bf90aca773bc4084e3bf76636ebee2141a9665bb9709c5cc715d1b3875b237e9"
 dependencies = [
  "farrer-park",
+ "hashbrown 0.16.1",
  "miniz_oxide 0.8.9",
  "outram-park-fork-cfmesh",
  "petir",
@@ -7235,10 +7258,11 @@ dependencies = [
 
 [[package]]
 name = "outram-foam-appbuilder-lib"
-version = "0.1.7"
+version = "0.1.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "daf13fdc78b62503fccced2489130329b4770d3e90bcd28b24b92d4aa41ceb00"
+checksum = "39dadc8a85ed8cc92fd71b0e93d967e3cb30921c6e65afe8d1e35dd3909d0f62"
 dependencies = [
+ "hashbrown 0.16.1",
  "ndarray",
  "outram-foam-basic-lib",
  "outram-foam-multiphase",
@@ -7251,11 +7275,10 @@ dependencies = [
 
 [[package]]
 name = "outram-foam-basic-lib"
-version = "0.1.8"
+version = "0.1.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b5f5978d57b01bdf35050d32e911b7e998ad5f940d1b89d18f6fe2b89c0e33ba"
+checksum = "a36e1cd60c0eb335d1281911f23abdc9661abd85c311db60af9bbd9a43ad8df1"
 dependencies = [
- "ndarray",
  "petir",
  "thiserror 2.0.20",
  "uom",
@@ -7263,24 +7286,26 @@ dependencies = [
 
 [[package]]
 name = "outram-foam-cli"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d79ed4aec655c6128a59f5b2746777a82f7dc706fe3a561ff5d885ece71e3883"
+checksum = "ac661fcd6bd0f24f9c1a2d1c5dbdcacf6a733b5b8c90b75aca1fe01c15cf88de"
 dependencies = [
  "clap",
  "outram-foam-appbuilder-lib",
  "outram-foam-basic-lib",
  "outram-foam-mesh",
+ "outram-park-fork-cfmesh",
  "thiserror 2.0.20",
  "uom",
 ]
 
 [[package]]
 name = "outram-foam-mesh"
-version = "0.1.3"
+version = "0.1.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3085c60f8df5f5ba3c92d5c72d444032edfdaf014f0418bed6ce64e562a6cb04"
+checksum = "0b2522100f0b095ce8f26413735acd177f489338f4f93c231a7f2020aed4596b"
 dependencies = [
+ "hashbrown 0.16.1",
  "ndarray",
  "outram-foam-basic-lib",
  "petir",
@@ -7290,9 +7315,9 @@ dependencies = [
 
 [[package]]
 name = "outram-foam-multiphase"
-version = "0.0.5"
+version = "0.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a54af28c128fcda66b212f7ddde8885cbb23f1f202de77fa7491e56d9e8a0907"
+checksum = "54cfa560d7f271f635af488158f8ec2693feb1bd5903e6525a1a104e62f15e84"
 dependencies = [
  "outram-foam-basic-lib",
  "petir",
@@ -7302,11 +7327,10 @@ dependencies = [
 
 [[package]]
 name = "outram-foam-turbulence-lib"
-version = "0.1.5"
+version = "0.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ce418f18409f1431333451bf4f548470a76b4e74371b2b4c556f2fe769a2a9b1"
+checksum = "40b7d53aecc29a370d8cf057e86aea8e51ccb65b1b5b8b8731061e9c70d68b59"
 dependencies = [
- "ndarray",
  "outram-foam-basic-lib",
  "petir",
  "thiserror 2.0.20",
@@ -7315,11 +7339,12 @@ dependencies = [
 
 [[package]]
 name = "outram-mc-libs"
-version = "0.0.7"
+version = "0.0.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b09222b100d859f8a138de1f4f8bfe584aaf64c033b5c8f326d74bd54cb77cbb"
+checksum = "dfbedcf2308f644228d1ef45f416731f1de54128be82fabbe324301a8797bd48"
 dependencies = [
  "fission-yields-data",
+ "hashbrown 0.16.1",
  "log",
  "miniz_oxide 0.8.9",
  "ndarray",
@@ -7333,6 +7358,7 @@ dependencies = [
  "raffles",
  "ratatui",
  "rayon",
+ "spin 0.10.1",
  "tampines-steam-tables",
  "thiserror 2.0.20",
  "uom",
@@ -7341,7 +7367,7 @@ dependencies = [
 
 [[package]]
 name = "outram-park"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "bedok",
  "bishan",
@@ -7358,6 +7384,7 @@ dependencies = [
  "egui 0.29.1",
  "farrer-park",
  "kaki-bukit",
+ "kembangan",
  "knowledge-oriented-vv-analysis-for-nuclear-sciences-kovan",
  "kovan-codegen",
  "kovan-common",
@@ -7389,6 +7416,7 @@ dependencies = [
  "outram-park-mpi",
  "pasir-ris",
  "petir",
+ "punggol",
  "pyo3",
  "raffles",
  "ratatui",
@@ -7403,21 +7431,24 @@ dependencies = [
 
 [[package]]
 name = "outram-park-digital-twin-engine"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "12606f9f2ef823035d0eebbae137330f9bf6e65289402e4a28bbc9c51a696338"
+checksum = "38de0ea8c77f834459620760aa9435533b4853c72e131ffa40454a25f0add258"
 dependencies = [
  "async-opcua",
  "bugis",
  "chem-eng-real-time-process-control-simulator",
  "csv",
+ "dhoby-ghaut",
  "directories 5.0.1",
  "eframe 0.36.1",
  "egui 0.36.1",
  "egui_extras",
  "egui_plot",
  "env_logger",
+ "js-sys",
  "local-ip-address",
+ "log",
  "mdns-sd",
  "nee_soon",
  "njoy-outram-park-fork",
@@ -7426,32 +7457,39 @@ dependencies = [
  "outram-foam-mesh",
  "outram-mc-libs",
  "outram-park-fork-dwsim-libs",
+ "outram-park-fork-moltres",
  "petir",
  "raffles",
  "tampines",
  "tampines-steam-tables",
+ "teh-o-prke",
  "thiserror 2.0.20",
  "tokio",
  "tuas_boussinesq_solver",
  "uom",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
  "web-time",
 ]
 
 [[package]]
 name = "outram-park-fork-cfmesh"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bd811b17c1bb40a3bb6b8353b2a422281c07d3aa8a2c8c5455923d1416013058"
+checksum = "00cda3e1cef7089e73c1a8e150890219b3608ca51b7a59314f1208454d941334"
 dependencies = [
+ "hashbrown 0.16.1",
  "outram-foam-basic-lib",
+ "outram-foam-mesh",
  "petir",
 ]
 
 [[package]]
 name = "outram-park-fork-coolprop"
-version = "0.1.4"
+version = "0.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "12d50a9dd61ed791682f06a900ab7af95b29688aea1f4a0f901e99844783e57a"
+checksum = "691b8b959e9dbfa0916eb8b44fff34da17cbf862ede015b919e99ea452adaa60"
 dependencies = [
  "outram-foam-basic-lib",
  "petir",
@@ -7460,10 +7498,11 @@ dependencies = [
 
 [[package]]
 name = "outram-park-fork-dwsim-libs"
-version = "0.0.5"
+version = "0.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "505a6b3ec995996c6fa59cde849eb4cb031c93e9d5e6c510122d3903afed5e2a"
+checksum = "53ea8114605537bcf831f4d0c320ee5db86d171f8757371c3bf251f99ca9b39d"
 dependencies = [
+ "hashbrown 0.16.1",
  "ndarray",
  "petir",
  "thiserror 2.0.20",
@@ -7473,10 +7512,11 @@ dependencies = [
 
 [[package]]
 name = "outram-park-fork-liggghts"
-version = "0.0.3"
+version = "0.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d847d31e03c57872c330ee60384ec60f04eb0f6e027a4137216f8b2a8071b056"
+checksum = "723729637cb9665714321c0e931e009709e209baf317128d0aa8664a2a1e3ac7"
 dependencies = [
+ "hashbrown 0.16.1",
  "petir",
  "raffles",
  "rayon",
@@ -7487,21 +7527,22 @@ dependencies = [
 
 [[package]]
 name = "outram-park-fork-moltres"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "205e0164c358c9767273f433809170d3c6dd5a067f958eab4110b0f84cdd1d53"
+checksum = "990ac4f54e17699e37477533ffc1c8615b35b3bfeb44992b3dedaa50201e3bc7"
 dependencies = [
  "outram-foam-basic-lib",
  "petir",
+ "serde_json",
  "thiserror 2.0.20",
  "uom",
 ]
 
 [[package]]
 name = "outram-park-fork-offbeat"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6bcab5742f68cc21e3d50efe7ea775e9b4263b1096185a2504ce89fcf7c6807c"
+checksum = "0a0866d5bf36799bb3ebcbae534b0fd529e464a4ebfb13babfc64a18fa2aefae"
 dependencies = [
  "outram-foam-basic-lib",
  "petir",
@@ -7511,9 +7552,9 @@ dependencies = [
 
 [[package]]
 name = "outram-park-fork-onix"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d0a3388c88e07b051b8ac5b36ebbff4412bbb6a1e8a7defa74d432aea8a30bd7"
+checksum = "aa1abf0711bd20f13f03752b25dd366a57d4ad5020ae051da8e9e9625c4b2dea"
 dependencies = [
  "petir",
  "thiserror 2.0.20",
@@ -7522,9 +7563,9 @@ dependencies = [
 
 [[package]]
 name = "outram-park-fork-pflotran"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8912d909bdcb3eb82785de7611a7c253eff4d1ad74e4d49e79c4a3bbd3d6c57c"
+checksum = "f59029de034974687deba09b19a2b678cb72e04da8a7de3e90d6fc10f0d6bab6"
 dependencies = [
  "hdf5-pure",
  "outram-foam-basic-lib",
@@ -7539,9 +7580,9 @@ dependencies = [
 
 [[package]]
 name = "outram-park-fork-thermochimica"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b93209a63df225c3927039be782b04aa83749465e64d9ea72215b2500fd50936"
+checksum = "4a9fe5d04ae6db1af37d641ac37b82cf426b0c96efa8f4ecc9706daa5d675d30"
 dependencies = [
  "petir",
  "thiserror 2.0.20",
@@ -7550,9 +7591,9 @@ dependencies = [
 
 [[package]]
 name = "outram-park-mpi"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8cda7f1763a406caa320383cccd68d71d294de91e0b1aa47aa52b40975a6a761"
+checksum = "313ace10afd611e209d82ed687d5bac84286599c3fa05599f4983d17499367b7"
 dependencies = [
  "thiserror 2.0.20",
 ]
@@ -7612,9 +7653,9 @@ dependencies = [
 
 [[package]]
 name = "pasir-ris"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "381583282f0621cb09e0c31983b9d1acaf3d28a7782ad9c252800ba9a7151219"
+checksum = "cf5fb80ce9d8710ce91ee56092667765df95aeca36ee65300b3451c44087c652"
 dependencies = [
  "bishan",
  "buangkok",
@@ -7706,9 +7747,9 @@ checksum = "3637c05577168127568a64e9dc5a6887da720efef07b3d9472d45f63ab191166"
 
 [[package]]
 name = "petir"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5a2709b5d9bb9fc040a7718f2cc56929fc9fb7ec625955a0c4cf359a67dff95b"
+checksum = "d91bae20409b8ea51fb0a09658959652c1022c29e6ee400416244170fab10b4b"
 dependencies = [
  "faer",
  "libm",
@@ -8157,6 +8198,17 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1d8f70e07b9c3962945a74e59ca1c511bba65b6419468acc217c457d93f3c740"
 
 [[package]]
+name = "punggol"
+version = "0.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "18dddc941afc7f43b93954728babd2797b0b943fc883b68ddcad9c6f8e6e77ad"
+dependencies = [
+ "outram-mc-libs",
+ "petir",
+ "thiserror 2.0.20",
+]
+
+[[package]]
 name = "pxfm"
 version = "0.1.30"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -8294,10 +8346,11 @@ checksum = "dc33ff2d4973d518d823d61aa239014831e521c75da58e3df4840d3f47749d09"
 
 [[package]]
 name = "raffles"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "49e73ab2ce80d515b66e199a088686a5d141e92a7f7e03183b5a3cb20c662abb"
+checksum = "b316a67aa9bea80cf9a2a9062f9b297bc0093bcbd60b43749b7caafc41f96a6e"
 dependencies = [
+ "hashbrown 0.16.1",
  "petir",
  "thiserror 2.0.20",
  "uom",
@@ -8572,9 +8625,9 @@ checksum = "03251193000f4bd3b042892be858ee50e8b3719f2b08e5833ac4353724632430"
 
 [[package]]
 name = "redhill"
-version = "0.0.3"
+version = "0.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1db138762a720f190814d5a7fe3b2e1b7e6c31302607676cb1f54b6ffccf3117"
+checksum = "0915fe741d1a1b4072637924e7eabd5694a849eaff89f72dd34de334e40d1e6f"
 
 [[package]]
 name = "redox_syscall"
@@ -8915,19 +8968,21 @@ checksum = "2ab42ca02749e120097e328d91d415325bdf43b1c72c4c8badf37375fe40a813"
 
 [[package]]
 name = "sembawang"
-version = "0.0.2"
+version = "0.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "df5b0073019ea7e728426f33731b447512ef66f0e658544fe10b7c0a5095d704"
+checksum = "822889ac9f460a7a52ed4d1925954435fcc43578d9656f53f6c0c177f4bea3f0"
 dependencies = [
  "boon-lay",
  "buangkok",
  "changi",
  "fission-yields-data",
+ "hashbrown 0.16.1",
  "openmc-endf-8-depletion-lib-a",
  "openmc-endf-8-depletion-lib-b",
  "outram-mc-libs",
  "outram-park-fork-offbeat",
  "petir",
+ "spin 0.10.1",
  "tampines",
  "tampines-steam-tables",
  "teh-o-prke",
@@ -8960,18 +9015,6 @@ checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
 dependencies = [
  "serde_core",
  "serde_derive",
-]
-
-[[package]]
-name = "serde-xml-rs"
-version = "0.8.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cc2215ce3e6a77550b80a1c37251b7d294febaf42e36e21b7b411e0bf54d540d"
-dependencies = [
- "log",
- "serde",
- "thiserror 2.0.20",
- "xml",
 ]
 
 [[package]]
@@ -9389,6 +9432,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "spin"
+version = "0.10.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "023a211cb3138dbc438680b32560ad89f699977624c9f8dbb95a47d5b4c07dd3"
+
+[[package]]
 name = "spirv"
 version = "0.3.0+sdk-1.3.268.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -9608,9 +9657,9 @@ dependencies = [
 
 [[package]]
 name = "tampines"
-version = "0.0.4"
+version = "0.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "35981d34ea02e1cae737788bd19945e4c5f21c5de11437f766d288175d69dd3b"
+checksum = "194d70324962b857acc671acedb6740cd302dcd7c00692c8e3f63ea3db16be90"
 dependencies = [
  "boon-lay",
  "chem-eng-real-time-process-control-simulator",
@@ -9631,12 +9680,10 @@ dependencies = [
 
 [[package]]
 name = "tampines-steam-tables"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "696ffd91644f508017dad06e7c7f4f28459bf14f4a9090814de81acc80505e40"
+checksum = "87358daf48be9f4b9853b627149927840f14cdbb906f6647a800c02fdc46a7cc"
 dependencies = [
- "approx",
- "ndarray",
  "outram-foam-basic-lib",
  "petir",
  "thiserror 2.0.20",
@@ -9657,11 +9704,10 @@ checksum = "adb6935a6f5c20170eeceb1a3835a49e12e19d792f6dd344ccc76a985ca5a6ca"
 
 [[package]]
 name = "teh-o-prke"
-version = "0.1.8"
+version = "0.1.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "936b0d39ee0fbd4db750f7a226c9d465998858c8b4caba7693d76ed5e8d89b23"
+checksum = "dbd022244680627a231b20f00b447a49ef39b0a1480973ae14db626736f96b5a"
 dependencies = [
- "approx",
  "chem-eng-real-time-process-control-simulator",
  "ndarray",
  "petir",
@@ -10059,15 +10105,17 @@ checksum = "d2df906b07856748fa3f6e0ad0cbaa047052d4a7dd609e231c4f72cee8c36f31"
 
 [[package]]
 name = "tuas_boussinesq_solver"
-version = "0.1.9"
+version = "0.1.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f5044b2080051ebe93f39ebc0b6da6a5e5a8b41b355df45cf65bf03f18a6d1eb"
+checksum = "0464a4741b26d14a21d1cbc0e905a7406cf524ba0a58a88e7ef7be8fc21a938b"
 dependencies = [
  "approx",
  "csv",
  "env_logger",
  "ndarray",
+ "outram-park-fork-coolprop",
  "petir",
+ "spin 0.10.1",
  "thiserror 2.0.20",
  "uom",
 ]
@@ -11912,12 +11960,6 @@ name = "xkeysym"
 version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b9cc00251562a284751c9973bace760d86c0276c471b4be569fe6b068ee97a56"
-
-[[package]]
-name = "xml"
-version = "1.4.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2f45bb2c13fec6a6cb4c0f76a7e94839e110a14ec803ec2940777a94c347bc52"
 
 [[package]]
 name = "xml-rs"
